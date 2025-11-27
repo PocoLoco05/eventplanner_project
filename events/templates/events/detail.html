@@ -1,0 +1,9 @@
+
+{% extends 'events/base.html' %}
+{% block content %}
+  <h2>{{ event.title }}</h2>
+  <p><strong>Начало:</strong> {{ event.start }}</p>
+  <p>{{ event.description }}</p>
+  <p><strong>Notify:</strong> {{ event.notify }} (за {{ event.notify_before_minutes }} мин)</p>
+  <a href="{% url 'events:list' %}">← Назад</a>
+{% endblock %}

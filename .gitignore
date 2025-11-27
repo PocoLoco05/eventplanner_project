@@ -1,0 +1,33 @@
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+.env/
+.env.local
+.env.*.local
+
+# Django stuff:
+*.log
+*.pot
+*.pyc
+db.sqlite3
+media
+
+# IDEs
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# distribution
+build/
+dist/
+*.egg-info/
+
+# pyenv
+.python-version
