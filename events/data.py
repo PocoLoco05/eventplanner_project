@@ -1,13 +1,13 @@
 
 from datetime import datetime, timedelta
-
+from django.utils import timezone
 # Sample in-code data: list of event dicts
 EVENTS = [
     {
         'id': 1,
         'title': 'Встреча команды',
         'description': 'Обсуждение спринта и планов.',
-        'start': datetime.now() + timedelta(days=1),
+        'start': timezone.now() + timedelta(days=1),
         'notify_before_minutes': 60,
         'notify': True,
         'created_by': 'admin',
@@ -16,7 +16,7 @@ EVENTS = [
         'id': 2,
         'title': 'День рождения коллеги',
         'description': 'Подарить открытку и торт.',
-        'start': datetime.now() + timedelta(days=7),
+        'start': timezone.now() + timedelta(days=7),
         'notify_before_minutes': 1440,
         'notify': False,
         'created_by': 'ivan',
