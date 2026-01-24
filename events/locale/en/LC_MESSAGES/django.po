@@ -1,0 +1,78 @@
+# SOME DESCRIPTIVE TITLE.
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Event Planner 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-01-24 18:45+0500\n"
+"PO-Revision-Date: 2026-01-24 18:45+0500\n"
+"Last-Translator: Gleb Zhilenkov <gl.zhilenkov@yandex.ru>\n"
+"Language-Team: English <en@li.org>\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: events/templates/events/base.html
+msgid "Event Planner"
+msgstr "Event Planner"
+
+#: events/templates/events/base.html
+msgid "Назад"
+msgstr "Back"
+
+
+#: events/templates/events/create.html
+msgid "Создать событие"
+msgstr "Create Event"
+
+#: events/templates/events/create.html
+msgid "Сохранить"
+msgstr "Save"
+
+#: events/templates/events/create.html
+msgid "Отмена"
+msgstr "Cancel"
+
+#: events/templates/events/detail.html
+msgid "Начало:"
+msgstr "Start:"
+
+#: events/templates/events/detail.html
+msgid "Предупреждение:"
+msgstr "Warning:"
+
+#: events/templates/events/detail.html
+msgid "за %(minutes)s мин"
+msgstr "in %(minutes)s min"
+
+#: events/forms.py
+msgid "Название"
+msgstr "Title"
+
+#: events/forms.py
+msgid "Описание"
+msgstr "Description"
+
+#: events/forms.py
+msgid "Начало (YYYY-MM-DD HH:MM)"
+msgstr "Start (YYYY-MM-DD HH:MM)"
+
+#: events/forms.py
+msgid "Уведомлять"
+msgstr "Notify"
+
+#: events/forms.py
+msgid "Минут до события"
+msgstr "Minutes before event"
+
+#: events/templates/events/list.html
+msgid "Событий нет"
+msgstr "No events"
+
+#: events/templates/events/list.html
+msgid "Уведомление за %(minutes)s мин"
+msgstr "Notification in %(minutes)s min"

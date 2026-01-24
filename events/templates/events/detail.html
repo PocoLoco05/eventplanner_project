@@ -1,9 +1,23 @@
-
 {% extends 'events/base.html' %}
+{% load i18n %}
+
 {% block content %}
   <h2>{{ event.title }}</h2>
-  <p><strong>Начало:</strong> {{ event.start }}</p>
-  <p>{{ event.description }}</p>
-  <p><strong>Предупреждение:</strong> за {{ event.notify_before_minutes }} мин</p>
-  <a href="{% url 'events:list' %}">← Назад</a>
+
+  <p><strong>{% trans "Начало:" %}</strong> {{ event.start }}</p>
+
+  {% if event.description %}
+    <p>{{ event.description }}</p>
+  {% endif %}
+
+  {% if event.notify %}
+    <p>
+      <strong>{% trans "Предупреждение:" %}</strong>
+      {% blocktrans with minutes=event.notify_before_minutes %}
+        за {{ minutes }} мин
+      {% endblocktrans %}
+    </p>
+  {% endif %}
+
+  <a href="{% url 'events:list' %}">← {% trans "Назад" %}</a>
 {% endblock %}

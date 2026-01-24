@@ -8,6 +8,10 @@ SECRET_KEY = 'replace-me-for-production'
 
 DEBUG = True
 
+LOCALE_PATHS = [
+    BASE_DIR / 'locale',
+]
+
 ALLOWED_HOSTS = []
 
 INSTALLED_APPS = [
@@ -23,6 +27,7 @@ INSTALLED_APPS = [
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
     'django.contrib.sessions.middleware.SessionMiddleware',
+    'django.middleware.locale.LocaleMiddleware',
     'django.middleware.common.CommonMiddleware',
     'django.middleware.csrf.CsrfViewMiddleware',
     'django.contrib.auth.middleware.AuthenticationMiddleware',
@@ -59,10 +64,15 @@ DATABASES = {
     }
 }
 
-LANGUAGE_CODE = 'ru-ru'
+LANGUAGE_CODE = 'ru'
 TIME_ZONE = 'Europe/Moscow'
 USE_I18N = True
 USE_TZ = True
 
+LANGUAGES = [
+    ('ru', ('Russian')),
+    ('en', ('English')),
+]
+LANGUAGE_COOKIE_NAME = 'django_language'
 STATIC_URL = '/static/'
 STATICFILES_DIRS = [ BASE_DIR / 'static' ]

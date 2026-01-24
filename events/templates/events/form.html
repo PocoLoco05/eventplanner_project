@@ -1,11 +1,13 @@
-
 {% extends 'events/base.html' %}
+{% load i18n %}
+
 {% block content %}
-  <h2>Создать событие</h2>
+  <h2>{% trans "Создать событие" %}</h2>
+
   <form method="post">
     {% csrf_token %}
     {{ form.as_p }}
-    <button class="btn btn-success" type="submit">Сохранить</button>
-    <a class="btn btn-secondary" href="{% url 'events:list' %}">Отмена</a>
+    <button class="btn btn-success" type="submit">{% trans "Сохранить" %}</button>
+    <a class="btn btn-secondary" href="{% url 'events:list' %}">{% trans "Отмена" %}</a>
   </form>
 {% endblock %}
