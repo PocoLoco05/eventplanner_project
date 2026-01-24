@@ -76,3 +76,10 @@ msgstr "No events"
 #: events/templates/events/list.html
 msgid "Уведомление за %(minutes)s мин"
 msgstr "Notification in %(minutes)s min"
+
+msgid "Предупредить"
+msgstr "Message"
+
+msgid "За сколько минут до события"
+msgstr "Minutes before"
+

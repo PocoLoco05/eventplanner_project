@@ -1,3 +1,17 @@
+{#{% extends 'events/base.html' %}#}
+{#{% load i18n %}#}
+{##}
+{#{% block content %}#}
+{#  <h2>{% trans "Создать событие" %}</h2>#}
+{##}
+{#  <form method="post">#}
+{#    {% csrf_token %}#}
+{#    {{ form.as_p }}#}
+{#    <button class="btn btn-success" type="submit">{% trans "Сохранить" %}</button>#}
+{#    <a class="btn btn-secondary" href="{% url 'events:list' %}">{% trans "Отмена" %}</a>#}
+{#  </form>#}
+{#{% endblock %}#}
+
 {% extends 'events/base.html' %}
 {% load i18n %}
 
@@ -6,7 +20,52 @@
 
   <form method="post">
     {% csrf_token %}
-    {{ form.as_p }}
+
+    <!-- Название -->
+    <div class="mb-3">
+      {{ form.title.label_tag }}<br>
+      {{ form.title }}
+      {% if form.title.errors %}
+        <div class="text-danger">{{ form.title.errors }}</div>
+      {% endif %}
+    </div>
+
+    <!-- Описание -->
+    <div class="mb-3">
+      {{ form.description.label_tag }}<br>
+      {{ form.description }}
+      {% if form.description.errors %}
+        <div class="text-danger">{{ form.description.errors }}</div>
+      {% endif %}
+    </div>
+
+    <!-- Время начала -->
+    <div class="mb-3">
+      {{ form.start.label_tag }}<br>
+      {{ form.start }}
+      {% if form.start.errors %}
+        <div class="text-danger">{{ form.start.errors }}</div>
+      {% endif %}
+    </div>
+
+    <!-- Чекбокс "Предупредить" -->
+    <div class="form-check mb-3">
+      {{ form.notify }} {{ form.notify.label_tag }}
+      {% if form.notify.errors %}
+        <div class="text-danger">{{ form.notify.errors }}</div>
+      {% endif %}
+    </div>
+
+    <!-- Поле минут -->
+    <div class="mb-3">
+      {{ form.notify_before_minutes.label_tag }}<br>
+      {{ form.notify_before_minutes }}
+      {% if form.notify_before_minutes.errors %}
+        <div class="text-danger">{{ form.notify_before_minutes.errors }}</div>
+      {% endif %}
+    </div>
+
+    <!-- Кнопки -->
     <button class="btn btn-success" type="submit">{% trans "Сохранить" %}</button>
     <a class="btn btn-secondary" href="{% url 'events:list' %}">{% trans "Отмена" %}</a>
   </form>
